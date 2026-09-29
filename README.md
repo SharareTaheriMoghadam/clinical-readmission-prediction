@@ -1,4 +1,3 @@
-
 Ontology-Enhanced Explainable Clinical Readmission Prediction
 
 An Interpretable Machine Learning Framework for Risk Stratification and Human–AI Clinical Decision Support
@@ -9,7 +8,23 @@ An Interpretable Machine Learning Framework for Risk Stratification and Human–
 "Ontology" --->
 "Healthcare AI" --->
 "Status"
+___
+Associated Research Manuscript
 
+This project is associated with pre-published research manuscripts.
+
+Authors
+
+- Sharare Taheri Moghadam, PhD
+- Md Shafiqur Rahman Jabin, PhD
+
+Corresponding author:
+Md Shafiqur Rahman Jabin
+Department of Medicine and Optometry
+Linnaeus University, Kalmar, Sweden
+Email: mdshafiqur.rahmanjabin@lnu.se
+
+The associated manuscripts are currently pre-published / under peer review.
 ---
 
 Overview
